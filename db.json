@@ -1,0 +1,35 @@
+{
+  "blogs": [
+    {
+      "title": "Welcome to Dojo Blog",
+      "body": "This is our first dummy blog. Aap 'New Blog' se aur bhi data add kar sakte hain!",
+      "author": "mario",
+      "id": "1"
+    },
+    {
+      "title": "mfdk",
+      "body": "dcd",
+      "author": "mario",
+      "id": "BYkf6LZh1AI"
+    },
+    {
+      "title": "asdfg",
+      "body": "asdfghj",
+      "author": "mario",
+      "id": "NE4IZdHfGXQ"
+    },
+    {
+      "title": "r",
+      "body": "fees",
+      "author": "mario",
+      "id": "HmVKCAxU_mA"
+    },
+    {
+      "title": "obj",
+      "body": "bhjbj",
+      "author": "yoshi",
+      "id": "ZzWLn-GC8TA"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
